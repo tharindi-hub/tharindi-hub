@@ -1,8 +1,23 @@
-## Hi there. I'm Udeshi Tharindi👋
+##   Udeshi Tharindi 
 
 <!--
  # Hey there👋, Welcome to my Github Profile
+<!-- Animated Header Background -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Hi%2C+I'm+Udeshi+Tharindi+%F0%9F%91%8B;Welcome+to+my+GitHub+profile">
+  <img alt="Header" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=1E90FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Hi%2C+I'm+Udeshi+Tharindi+%F0%9F%91%8B;Welcome+to+my+GitHub+profile">
+</picture>
 
+</div>
+
+---
+
+<!-- Animated Background Section -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tharindi-hub/tharindi-hub/main/assets/background.gif" alt="background" width="100%">
+</div>
+
+---
 <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=22EBF7&size=25&center=false&lines=hey!+its+Kaustav;Full+stack+web+developer...;Data+Science+Enthusiast...;Tech+Blogger...;Active+Open+Source+Contributor..."/>
  
  <p>- <i>A comp-sci undergraduate student and a aspiring software developer with good problem-solving skills. Able to perform well in a team. Passionate about coding and equipped with a diverse and promising skill-set, placing a special emphasis on writing good quality code. Also regularly write technical content and articles for various popular tech sites.</i></p>
